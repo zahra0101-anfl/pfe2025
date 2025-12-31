@@ -1,0 +1,55 @@
+year,month,carrier,carrier_name,airport,airport_name,arr_flights,arr_del15,carrier_ct,weather_ct,nas_ct,security_ct,late_aircraft_ct,arr_cancelled,arr_diverted,arr_delay,carrier_delay,weather_delay,nas_delay,security_delay,late_aircraft_delay
+2022,5,9E,Endeavor Air Inc.,ABE,"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",136,7,5.95,0,0.05,0,1,0,0,255,222,0,4,0,29
+2022,5,9E,Endeavor Air Inc.,ABY,"Albany, GA: Southwest Georgia Regional",91,16,7.38,0,2.54,0,06.09,0,0,884,351,0,81,0,452
+2022,5,9E,Endeavor Air Inc.,ACK,"Nantucket, MA: Nantucket Memorial",19,2,0.13,0,1,0,0.88,1,0,138,4,0,106,0,28
+2022,5,9E,Endeavor Air Inc.,AEX,"Alexandria, LA: Alexandria International",88,14,7.26,0.76,4.35,0,1.64,0,0,947,585,35,125,0,202
+2022,5,9E,Endeavor Air Inc.,AGS,"Augusta, GA: Augusta Regional at Bush Field",181,19,13.84,0,03.07,0,02.09,0,0,808,662,0,87,0,59
+2022,5,9E,Endeavor Air Inc.,ALB,"Albany, NY: Albany International",134,18,4.42,1,6.48,0,06.09,5,0,917,224,78,398,0,217
+2022,5,9E,Endeavor Air Inc.,ATL,"Atlanta, GA: Hartsfield-Jackson Atlanta International",3042,453,142.96,13.53,106.98,0,189.53,2,3,38397,20775,1205,3610,0,12807
+2022,5,9E,Endeavor Air Inc.,ATW,"Appleton, WI: Appleton International",118,13,4.83,0,6.85,0,1.32,0,0,914,578,0,171,0,165
+2022,5,9E,Endeavor Air Inc.,AUS,"Austin, TX: Austin - Bergstrom International",53,8,5.23,1,0.89,0,0.88,1,0,582,445,20,19,0,98
+2022,5,9E,Endeavor Air Inc.,AVL,"Asheville, NC: Asheville Regional",58,14,4.54,0,7.61,0,1.85,1,0,996,290,0,618,0,88
+2022,5,9E,Endeavor Air Inc.,AZO,"Kalamazoo, MI: Kalamazoo/Battle Creek International",91,15,9.74,0.97,3.34,0,0.95,0,0,590,450,35,87,0,18
+2022,5,9E,Endeavor Air Inc.,BGM,"Binghamton, NY: Greater Binghamton/Edwin A. Link Field",31,2,1.58,0,0.42,0,0,0,0,71,49,0,22,0,0
+2022,5,9E,Endeavor Air Inc.,BGR,"Bangor, ME: Bangor International",205,40,12.3,0,8.99,0,18.71,15,0,3058,702,0,933,0,1423
+2022,5,9E,Endeavor Air Inc.,BHM,"Birmingham, AL: Birmingham-Shuttlesworth International",49,3,0,0,1,0,2,2,0,306,0,0,90,0,216
+2022,5,9E,Endeavor Air Inc.,BMI,"Bloomington/Normal, IL: Central Il Regional Airport at Bloomington",71,5,1.66,0,1.4,0,1.95,0,0,256,138,0,30,0,88
+2022,5,9E,Endeavor Air Inc.,BNA,"Nashville, TN: Nashville International",172,33,10.32,0,10.08,0,12.6,12,1,2618,801,0,563,0,1254
+2022,5,9E,Endeavor Air Inc.,BOS,"Boston, MA: Logan International",322,65,12.92,,31.07,0,17.88,7,0,5559,1748,855,1579,0,1377
+2022,5,9E,Endeavor Air Inc.,BQK,"Brunswick, GA: Brunswick Golden Isles",92,14,8.51,,03.06,0,1.95,0,1,1506,1277,41,116,0,72
+2022,5,9E,Endeavor Air Inc.,BTR,"Baton Rouge, LA: Baton Rouge Metropolitan/Ryan Field",60,7,4.28,0,1.83,0,0.88,0,0,357,262,0,72,0,23
+2022,5,9E,Endeavor Air Inc.,BTV,"Burlington, VT: Burlington International",147,14,2.38,0.88,4.3,0,6.45,10,0,843,85,35,317,0,406
+2022,5,9E,Endeavor Air Inc.,BUF,"Buffalo, NY: Buffalo Niagara International",262,36,14.66,0,6.59,0,14.75,22,0,3517,932,0,979,0,1606
+2022,5,9E,Endeavor Air Inc.,BWI,"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",93,9,3.12,0,2.23,0,3.66,4,0,1204,389,0,156,0,659
+2022,5,9E,Endeavor Air Inc.,CAE,"Columbia, SC: Columbia Metropolitan",60,14,3.65,0.73,3.62,0,6,2,0,578,176,11,127,0,264
+2022,5,9E,Endeavor Air Inc.,CHA,"Chattanooga, TN: Lovell Field",67,10,5.39,0,2.59,0,02.01,0,,336,200,0,49,0,87
+2022,5,9E,Endeavor Air Inc.,CHO,"Charlottesville, VA: Charlottesville Albemarle",175,24,9,2.99,7.6,0,4.41,5,,1740,375,633,372,0,360
+2022,5,9E,Endeavor Air Inc.,CHS,"Charleston, SC: Charleston AFB/International",180,51,14.06,0,20.32,0,16.62,8,0,3297,782,0,1499,0,1016
+2022,5,9E,Endeavor Air Inc.,CID,"Cedar Rapids/Iowa City, IA: The Eastern Iowa",119,15,6.17,1.62,1.91,0,5.31,0,1,1242,541,110,134,0,457
+2022,5,9E,Endeavor Air Inc.,CLE,"Cleveland, OH: Cleveland-Hopkins International",229,40,17.77,0.15,6.98,1,14.1,17,0,2116,800,11,424,21,860
+2022,5,9E,Endeavor Air Inc.,CLT,"Charlotte, NC: Charlotte Douglas International",238,44,14.35,0,12.59,0,17.06,21,1,3189,918,0,721,0,1550
+2022,5,9E,Endeavor Air Inc.,CMH,"Columbus, OH: John Glenn Columbus International",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2022,5,9E,Endeavor Air Inc.,CRW,"Charleston/Dunbar, WV: Yeager",91,17,5.24,0.81,8.86,0,2.1,0,0,453,148,29,187,0,89
+2022,5,9E,Endeavor Air Inc.,CSG,"Columbus, GA: Columbus Airport",89,10,3.68,0.13,04.08,0,2.11,0,0,709,328,10,176,0,195
+2022,5,9E,Endeavor Air Inc.,CVG,"Cincinnati, OH: Cincinnati/Northern Kentucky International",587,107,24.61,05.09,34.92,0,42.38,21,0,7778,1171,527,3491,0,2589
+2022,5,9E,Endeavor Air Inc.,CWA,"Mosinee, WI: Central Wisconsin",92,11,1.42,1.3,5.45,0,2.83,0,0,605,53,220,198,0,134
+2022,5,9E,Endeavor Air Inc.,DAY,"Dayton, OH: James M Cox/Dayton International",15,3,1.68,0,0.6,0,0.71,0,0,109,68,0,16,0,25
+2022,5,9E,Endeavor Air Inc.,DCA,"Washington, DC: Ronald Reagan Washington National",205,47,12.6,0,27.89,0,6.5,6,1,2805,1074,0,1451,0,280
+2022,5,9E,Endeavor Air Inc.,DHN,"Dothan, AL: Dothan Regional",91,22,12.29,0,2.76,0,6.95,0,1,1260,626,0,109,0,525
+2022,5,9E,Endeavor Air Inc.,DLH,"Duluth, MN: Duluth International",62,6,1.31,1.94,1.32,0,1.43,0,1,364,38,90,36,0,200
+2022,5,9E,Endeavor Air Inc.,DSM,"Des Moines, IA: Des Moines International",218,29,11.89,0.75,6.2,0,10.16,3,0,1827,827,26,340,0,634
+2022,5,9E,Endeavor Air Inc.,DTW,"Detroit, MI: Detroit Metro Wayne County",1236,124,49.89,3.91,18.93,0,51.27,6,0,13279,7133,474,1343,0,4329
+2022,5,9E,Endeavor Air Inc.,EVV,"Evansville, IN: Evansville Regional",91,7,2.33,0,1.75,0,2.92,0,0,329,126,0,65,0,138
+2022,5,9E,Endeavor Air Inc.,EWR,"Newark, NJ: Newark Liberty International",157,37,5.79,2.15,26.96,0,02.09,10,0,2152,317,67,1660,0,108
+2022,5,9E,Endeavor Air Inc.,EYW,"Key West, FL: Key West International",3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2022,5,9E,Endeavor Air Inc.,FAY,"Fayetteville, NC: Fayetteville Regional/Grannis Field",92,10,8.58,0,0,0,1.42,0,0,485,447,0,0,0,38
+2022,5,9E,Endeavor Air Inc.,FSD,"Sioux Falls, SD: Joe Foss Field",31,3,1,0,2,0,0,0,0,119,87,0,32,0,0
+2022,5,9E,Endeavor Air Inc.,FWA,"Fort Wayne, IN: Fort Wayne International",89,17,9.9,0,2.96,0,4.15,0,0,2112,1700,0,124,0,288
+2022,5,9E,Endeavor Air Inc.,GNV,"Gainesville, FL: Gainesville Regional",22,4,2.89,0,1.11,0,0,0,0,173,140,0,33,0,0
+2022,5,9E,Endeavor Air Inc.,GPT,"Gulfport/Biloxi, MS: Gulfport-Biloxi International",48,3,2,0,1,0,0,0,0,184,164,0,20,0,0
+2022,5,9E,Endeavor Air Inc.,GRR,"Grand Rapids, MI: Gerald R. Ford International",80,13,4.92,0,2.71,0,5.37,6,0,1390,836,0,296,0,258
+2022,5,9E,Endeavor Air Inc.,GSO,"Greensboro/High Point, NC: Piedmont Triad International",114,19,7.61,0,07.06,0,4.34,6,0,2492,492,0,771,0,1229
+2022,5,9E,Endeavor Air Inc.,GSP,"Greer, SC: Greenville-Spartanburg International",80,14,4.66,0,4.73,0,4.61,4,0,1246,232,0,747,0,267
+2022,5,9E,Endeavor Air Inc.,GTR,"Columbus, MS: Golden Triangle Regional",90,9,2.89,0,3.94,0,2.17,0,0,453,198,0,114,0,141
+2022,5,9E,Endeavor Air Inc.,HPN,"White Plains, NY: Westchester County",101,13,06.09,0.44,4.33,0,2.14,1,1,605,401,7,113,0,84
+2022,5,9E,Endeavor Air Inc.,ILM,"Wilmington, NC: Wilmington International",120,21,03.02,0.95,14.6,0,2.43,2,0,1068,169,52,714,0,133
